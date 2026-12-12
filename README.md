@@ -9,11 +9,11 @@ I’m Hamza. I build Android and Windows tools like Phone Mic, which lets me joi
 
 | Project | What I worked on | Technologies |
 | --- | --- | --- |
-| **SkillSwap Campus** · private | I built the React web app for our student skill exchange, from browsing offers to confirming a session and checking a credit balance. I also defined the OpenAPI contract and added the typed client that connects the web app to the backend. | React, TypeScript, Vite, OpenAPI |
-| [Phone Mic](https://github.com/HamzaAGOUR/Phone-Mic) | I built the Android audio sender and Windows receiver. The phone keeps streaming over Wi-Fi with its screen off, and the receiver buffers the audio for apps like Discord and OBS. | Kotlin, C#, .NET, NAudio |
-| [Presa](https://github.com/HamzaAGOUR/Presa) | I co-created a Bluetooth presentation remote at EST Béni Mellal. It pairs as a keyboard and mouse so a presenter can advance slides, point with a trackpad, or step through DS Visualizer. | Kotlin, Android, Bluetooth HID |
-| [DS Visualizer](https://github.com/MehdiCherkane/dsa-visualizer) | I worked on this French-language tool for learning data structures in C. I added a shared PDF viewer for exercise sheets and a mobile-friendly page that shows students how to pair Presa. | TypeScript, Vite |
-| [Astro Vital](https://github.com/MehdiCherkane/space-health-monitor) | For our NASA Space Apps Challenge prototype, I worked on the API that saves crew monitoring sessions and replays readings. I also added end-to-end checks for the offline demo. | Python, FastAPI, pytest |
+| **SkillSwap Campus** · private | I built the React web app where students post offers, book sessions, and track credits in a wallet. I wrote the OpenAPI specification and generated a TypeScript client from it. | React, TypeScript, Vite, OpenAPI |
+| [Phone Mic](https://github.com/HamzaAGOUR/Phone-Mic) | I built an Android app that streams microphone audio over Wi-Fi even with the screen off. On Windows, I wrote a receiver that buffers audio to smooth out network delays and routes it to apps like Discord and OBS. | Kotlin, C#, .NET, NAudio |
+| [Presa](https://github.com/HamzaAGOUR/Presa) | I made an Android phone act as a Bluetooth keyboard and mouse. I built a trackpad with two-finger scrolling and added customizable controls for PowerPoint, PDFs, and DS Visualizer. | Kotlin, Android, Bluetooth HID |
+| [DS Visualizer](https://github.com/MehdiCherkane/dsa-visualizer) | I built the chapter on circular doubly linked lists, including the list operations and animations that show how pointers change. I also turned a C exercise on adding large numbers into five step-by-step simulations. | TypeScript, Vite |
+| [Astro Vital](https://github.com/MehdiCherkane/space-health-monitor) | I built the FastAPI backend for saving crew check-ins and added playback controls for crew and radiation data. I wrote tests to verify that even simultaneous retries save a check-in only once. | Python, FastAPI, pytest |
 
 ## Tech stack
 
