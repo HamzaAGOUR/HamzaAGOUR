@@ -2,6 +2,9 @@
 
 I’m Hamza. I build Android and Windows tools like Phone Mic, which lets me join a call using my phone as my PC microphone. I also build software with classmates at EST Béni Mellal. For SkillSwap Campus, I built the web app where students book time with each other and keep track of the credits they earn.
 
+[![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hamza-agour-069107439/)
+[![Email Hamza at hamza2007agour@gmail.com](https://img.shields.io/badge/Email%20me-16665B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamza2007agour@gmail.com)
+
 ## Featured projects
 
 | Project | What I worked on | Technologies |
